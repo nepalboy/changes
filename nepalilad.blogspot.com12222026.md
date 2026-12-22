@@ -75,3 +75,8 @@ Status: in progress. Result to be appended when verified live.
 - Tagline below title: "Travel, Technology, Nature and People — Hiking and climbing stories around the world".
 
 Status: in progress. Result to be appended when verified live.
+
+## Result — done Dec 22, 2026, about 9:55 AM PST, verified live
+
+- Header banner reduced ~40%: desktop min-height 300px → 180px, small screens 230px → 140px; title 46px → 33px (30px small), tagline 20px → 17px (16px small). Coast photo, overlay, red border kept.
+- Tagline (Settings > Description) now: "Travel, Technology, Nature and People — Hiking and climbing stories around the world".
