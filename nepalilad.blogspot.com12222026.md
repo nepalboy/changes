@@ -63,3 +63,8 @@ Status: in progress Dec 22, 2026 morning. Result to be appended when verified li
 - Change "I Love Immigration" link label to "Immiquest" (same URL iloveimmigration.blog).
 
 Status: in progress. Result to be appended when verified live.
+
+## Result — done Dec 22, 2026, about 9:53 AM PST, verified live
+
+- Blog Archive gadget moved directly below Search My Journey in right sidebar. Sidebar order: My Other Blogs, Search My Journey, Blog Archive, Geography Matters !!!, Analysis/Articles.
+- "I Love Immigration" renamed to "Immiquest" in My Other Blogs (same URL https://iloveimmigration.blog, between I Love Muse and Soccer).
