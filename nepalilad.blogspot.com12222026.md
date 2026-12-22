@@ -49,3 +49,10 @@ Status: in progress Dec 22, 2026 morning. Result to be appended when verified li
 3. Create a small table on the right of "It was a beautiful Sunday morning..." paragraph with all hike data: total time, length, elevation, difficulty level, etc. (Date Sun Dec 20, 2026; summit 6,533 ft; ~10.2 mi; gain ~2,400–2,500 ft; Medium; start 11:36 AM; summit ~1:44 PM; finish 3:34 PM; total 3h 58m; Sukat Road, Los Coyotes Reservation near Warner Springs.)
 
 Status: in progress Dec 22, 2026 morning. Result to be appended when verified live.
+
+## Result — done Dec 22, 2026, about 9:49 AM PST, verified live
+
+1. GitHub: this file updated and pushed (nepalboy/changes).
+2. Ads: top AdSense gadget (Cross-Column under header) removed in Layout; Side rail Auto ads turned OFF in AdSense (left ad), Anchor already OFF. Remaining ON: Auto ads overall, Vignette, in-page Banner. Right-sidebar AdSense gadget above My Other Blogs kept (not top/left). AdSense changes may take up to 1 hour to propagate.
+   Content moved left/widened: entire blog 900px → 1400px, right sidebar 300px; CSS left-aligns content (16px left margin, 20px padding desktop; full width mobile), empty Cross-Column collapsed. Theme backed up first.
+3. Hike Data table added floated right of opening "It was a beautiful Sunday morning." paragraph (full-width stacked on mobile), holiday style, 10 rows: Date Sun Dec 20, 2026; Summit 6,533 ft highest in San Diego County; Distance ~10.2 mi round trip; Elevation gain ~2,400–2,500 ft; Difficulty Medium; Start 11:36 AM PST; Summit ~1:44 PM PST; Finish 3:34 PM PST; Total 3h 58m; Trail Sukat Road, Los Coyotes Reservation near Warner Springs. No other post text/photos changed.
