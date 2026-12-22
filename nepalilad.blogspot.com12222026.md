@@ -35,3 +35,9 @@ Verified live Dec 22, 2026: homepage HTML contains holiday CSS + Flag Counter + 
 3. Fix font layout and sizes so it is easier to read (larger body text, line spacing, heading hierarchy, sidebar).
 
 Status: in progress Dec 22, 2026 morning. Result to be appended when verified live.
+
+## Result — done Dec 22, 2026, about 9:42 AM PST, verified live
+
+1. Red duplicate post title hidden via CSS (.post-title display:none, applies generally); in-post "Hot Springs Mountain" heading kept, post not deleted. Hot Springs post published date changed 12/21/26 8:30 PM → 12/20/26 8:30 PM, same URL. Date header now "Sunday, December 20, 2026".
+2. Header banner: Ravi's coast photo https://www.nepaliboy.com/images/nepalilad-header-banner.jpg as header background, cover/center, ~300px tall (230px small screens), red bottom border, translucent dark-green overlay + text shadow. Title 46px, tagline 20px, readable, not distorted.
+3. Fonts: post body 19px/1.7, paragraph spacing 1.15em; H1 36px, H2 27px, H3 22px; sidebar 16px/1.6, widget titles 19px; date header 20px; footer 15px; smaller headings under 700px. Holiday colors/sidebar/Flag Counter preserved.
