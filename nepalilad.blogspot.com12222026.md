@@ -56,3 +56,10 @@ Status: in progress Dec 22, 2026 morning. Result to be appended when verified li
 2. Ads: top AdSense gadget (Cross-Column under header) removed in Layout; Side rail Auto ads turned OFF in AdSense (left ad), Anchor already OFF. Remaining ON: Auto ads overall, Vignette, in-page Banner. Right-sidebar AdSense gadget above My Other Blogs kept (not top/left). AdSense changes may take up to 1 hour to propagate.
    Content moved left/widened: entire blog 900px → 1400px, right sidebar 300px; CSS left-aligns content (16px left margin, 20px padding desktop; full width mobile), empty Cross-Column collapsed. Theme backed up first.
 3. Hike Data table added floated right of opening "It was a beautiful Sunday morning." paragraph (full-width stacked on mobile), holiday style, 10 rows: Date Sun Dec 20, 2026; Summit 6,533 ft highest in San Diego County; Distance ~10.2 mi round trip; Elevation gain ~2,400–2,500 ft; Difficulty Medium; Start 11:36 AM PST; Summit ~1:44 PM PST; Finish 3:34 PM PST; Total 3h 58m; Trail Sukat Road, Los Coyotes Reservation near Warner Springs. No other post text/photos changed.
+
+## More changes requested Dec 22, 2026, 9:50 AM PST
+
+- Move Blog Archive below Search My Journey (right sidebar).
+- Change "I Love Immigration" link label to "Immiquest" (same URL iloveimmigration.blog).
+
+Status: in progress. Result to be appended when verified live.
