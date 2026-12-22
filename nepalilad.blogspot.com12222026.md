@@ -16,3 +16,14 @@ Dec 21, 2026 evening:
 - Hot Springs Mountain post replaced with full blog version (40 photos, compass elevations, no muse.ai links): https://nepalilad.blogspot.com/2026/12/hot-springs-mountain-dec-20-2026-hike.html
 - Black Mountain post replaced with full blog version (34 photos, no muse.ai links): https://nepalilad.blogspot.com/2026/12/black-mountain-dec-15-2026-hike.html
 - Right sidebar "HELPING NEPAL" gadget removed.
+
+## Result — done Dec 22, 2026, about 8:31 AM PST, verified live
+
+1. Bottom ad: no ad gadget in layout — it was AdSense Auto ads. Anchor ads turned OFF in AdSense > Ads > By site > nepalilad.blogspot.com > Overlay formats (3/3 → 2/3), saved. Side rail, vignette, in-page ads left unchanged. Google says changes may take up to 1 hour to show; banner may still appear briefly.
+2. Geography Matters !!!: old ClustrMaps embed (www2.clustrmaps.com) is dead/unreachable. Replaced in same sidebar gadget with Flag Counter Flag Map (s05.flagcounter.com/more/AEI5, green text/red border). Live map image now shows; counting starts fresh, old history not carried over.
+3. Holiday rebrand: theme backed up first (94 KB), then Theme > Customize > Advanced > Add CSS: deep green #0b3d2e/#14532d header/background/widget bars, warm red #b91c1c titles/borders/hover, gold #fbbf24/#d4af37 blog title/accents, cream #fff8e7/#fef3c7 content/sidebar, dark readable text. No layout/font/content change.
+4. NEXT BLOG / Hiking Aconcagua gadget removed from right sidebar. No post deleted.
+5. My Other Blogs (right sidebar) now lists 7 verified links: Nepaliboy, MedicSec, I Love Muse, I Love Immigration, Soccer, Traversing With Linux, Nepali Lad. Old entries Open Source Dilemma / Random Short Stories removed. Travelnew dropped — travelnew.nepaliboy.com and travel.nepaliboy.com do not resolve.
+
+Kept untouched: Search My Journey, Analysis/Articles, Blog Archive, footer, post content, title/URL/permissions. HELPING NEPAL not re-added.
+Verified live Dec 22, 2026: homepage HTML contains holiday CSS + Flag Counter + My Other Blogs links; zero "Aconcagua, the roof", zero "HELPING NEPAL".
