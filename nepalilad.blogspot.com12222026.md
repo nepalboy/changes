@@ -68,3 +68,10 @@ Status: in progress. Result to be appended when verified live.
 
 - Blog Archive gadget moved directly below Search My Journey in right sidebar. Sidebar order: My Other Blogs, Search My Journey, Blog Archive, Geography Matters !!!, Analysis/Articles.
 - "I Love Immigration" renamed to "Immiquest" in My Other Blogs (same URL https://iloveimmigration.blog, between I Love Muse and Soccer).
+
+## More changes requested Dec 22, 2026, 9:54 AM PST
+
+- Header photo looks too big: decrease header size by 40% (banner height ~300px → ~180px, title/tagline scaled down).
+- Tagline below title: "Travel, Technology, Nature and People — Hiking and climbing stories around the world".
+
+Status: in progress. Result to be appended when verified live.
