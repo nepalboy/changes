@@ -27,3 +27,11 @@ Dec 21, 2026 evening:
 
 Kept untouched: Search My Journey, Analysis/Articles, Blog Archive, footer, post content, title/URL/permissions. HELPING NEPAL not re-added.
 Verified live Dec 22, 2026: homepage HTML contains holiday CSS + Flag Counter + My Other Blogs links; zero "Aconcagua, the roof", zero "HELPING NEPAL".
+
+## More changes requested Dec 22, 2026, 9:38 AM PST
+
+1. Remove "Hot Springs Mountain — Dec 20, 2026 Hike" in red (duplicate post title); change date on top from Dec 21 to Dec 20, 2026 (Sunday).
+2. On the top, use Ravi's shared photo (coast/ocean cliff photo) as header banner. Hosted at https://www.nepaliboy.com/images/nepalilad-header-banner.jpg (nepalboy/myworld commit d456fc1, verified live).
+3. Fix font layout and sizes so it is easier to read (larger body text, line spacing, heading hierarchy, sidebar).
+
+Status: in progress Dec 22, 2026 morning. Result to be appended when verified live.
