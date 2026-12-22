@@ -41,3 +41,11 @@ Status: in progress Dec 22, 2026 morning. Result to be appended when verified li
 1. Red duplicate post title hidden via CSS (.post-title display:none, applies generally); in-post "Hot Springs Mountain" heading kept, post not deleted. Hot Springs post published date changed 12/21/26 8:30 PM → 12/20/26 8:30 PM, same URL. Date header now "Sunday, December 20, 2026".
 2. Header banner: Ravi's coast photo https://www.nepaliboy.com/images/nepalilad-header-banner.jpg as header background, cover/center, ~300px tall (230px small screens), red bottom border, translucent dark-green overlay + text shadow. Title 46px, tagline 20px, readable, not distorted.
 3. Fonts: post body 19px/1.7, paragraph spacing 1.15em; H1 36px, H2 27px, H3 22px; sidebar 16px/1.6, widget titles 19px; date header 20px; footer 15px; smaller headings under 700px. Holiday colors/sidebar/Flag Counter preserved.
+
+## More changes requested Dec 22, 2026, 9:44 AM PST
+
+1. Update changes in GitHub too (this file).
+2. Remove the ad on top. Remove the ad on left and move the content all the way to left.
+3. Create a small table on the right of "It was a beautiful Sunday morning..." paragraph with all hike data: total time, length, elevation, difficulty level, etc. (Date Sun Dec 20, 2026; summit 6,533 ft; ~10.2 mi; gain ~2,400–2,500 ft; Medium; start 11:36 AM; summit ~1:44 PM; finish 3:34 PM; total 3h 58m; Sukat Road, Los Coyotes Reservation near Warner Springs.)
+
+Status: in progress Dec 22, 2026 morning. Result to be appended when verified live.
