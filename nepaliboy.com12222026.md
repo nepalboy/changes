@@ -47,3 +47,8 @@
 
 ## Latest Stories heading lines deleted (Dec 22, 2026, late evening)
 - Ravi: "Remove latest stories to trail notes" then corrected "No delete two lines" — deleted both the "Latest Stories" heading and its subtitle entirely. No replacement heading; Travel/Others column headings remain.
+
+## Reminiscent and below → Travel (Dec 22, 2026, ~10:46 PM PST)
+- Moved 13 cards from Others to Travel: Reminiscent of Carbondale 11/12 and Inspiring : Five L (Jan 6, 2013) and every card below it in Others — Fall of 2012:Reinventing Myself...., The Change.....Summer of 2012, 2012 to 2069 - The Game of Number, 24*7*365 days, Fall in Carbondale, The Summer of 2011, After Six Months...., The Wind Moves On.........., After 100 Days, After One Month, Transition I, TRANSITION (Nov 16, 2010).
+- Final counts: 46 Travel / 11 Others (8 project cards + Ed Sheeran, Shakira, Petco volunteering).
+- Commit c8b02c6 to nepalboy/myworld.
