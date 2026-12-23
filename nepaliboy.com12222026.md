@@ -28,3 +28,8 @@
 - "2015 - Conundrum of Nature" (June 5, 2016, Others) moved to the very end of latestStories — now last card in the Others column.
 - "US@May 2009 - Reminiscent of past" (September 6, 2009) moved Others → Travel, in date position. Now 31 Travel / 18 Others.
 - Commit c0e3518 to nepalboy/myworld.
+
+## My Collections bottom section removed (Dec 22, 2026, ~10:36 PM PST)
+- Bottom "My Collections" section was a duplicate of Showcase of My Passions (same 8 projects cards). Its 8 cards moved into Others column as story cards dated Dec 22, 2026 (top of Others): Traversing With Time, MedicSec, Picture Speaks, San Diego Soccer, The Hope, My Muse Everest, I Love Immigration, Meet Me and Muse Everest at LinkedIn. Now 31 Travel / 26 Others, 57 cards total.
+- Bottom My Collections section deleted from homepage; /collections route and CollectionsPage removed. Showcase of My Passions above Latest Stories kept.
+- Commit fa8b6d5 to nepalboy/myworld.
