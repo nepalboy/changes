@@ -33,3 +33,9 @@
 - Bottom "My Collections" section was a duplicate of Showcase of My Passions (same 8 projects cards). Its 8 cards moved into Others column as story cards dated Dec 22, 2026 (top of Others): Traversing With Time, MedicSec, Picture Speaks, San Diego Soccer, The Hope, My Muse Everest, I Love Immigration, Meet Me and Muse Everest at LinkedIn. Now 31 Travel / 26 Others, 57 cards total.
 - Bottom My Collections section deleted from homepage; /collections route and CollectionsPage removed. Showcase of My Passions above Latest Stories kept.
 - Commit fa8b6d5 to nepalboy/myworld.
+
+## Showcase of My Passions section deleted (Dec 22, 2026, late evening)
+- Ravi: "Move all these cards to others and delete this section" (photo of Showcase of My Passions).
+- The 8 project cards (Traversing With Time, MedicSec, Picture Speaks, San Diego Soccer, The Hope, My Muse Everest, I Love Immigration, Meet Me and Muse Everest at LinkedIn) were already in the Others column of Latest Stories (dated Dec 22, 2026) — verified, no duplicates added.
+- Deleted the Showcase of My Passions section from homepage (src/App.tsx), removed unused ProjectCard/projects imports. Homepage now hero → Latest Stories (31 Travel / 26 Others) → footer.
+- Commit 7708424 to nepalboy/myworld.
