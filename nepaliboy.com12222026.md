@@ -44,3 +44,6 @@
 - Ravi: "all cards from Lawrence in nutshells to 2015 should goto travel".
 - Span contained: Lawrence in Nutshell (Jul 14, 2013, Others→Travel), Road Trip - Kansas City to San Diego (Mar 22, 2015, already Travel), 2015 - Conundrum of Nature (Others→Travel, repositioned by its Jun 5, 2016 date; this overrides its earlier bottom-of-Others placement per latest instruction).
 - Counts: 33 Travel / 24 Others.
+
+## Latest Stories heading lines deleted (Dec 22, 2026, late evening)
+- Ravi: "Remove latest stories to trail notes" then corrected "No delete two lines" — deleted both the "Latest Stories" heading and its subtitle entirely. No replacement heading; Travel/Others column headings remain.
