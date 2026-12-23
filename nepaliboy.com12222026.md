@@ -23,3 +23,8 @@
 - Moved 10 cards from Others to Travel (2006-2007 Nanjing/China course era): The End Begins, Under Shadow Of a Green Tree, Civilization and Superiority, Placidly Quiescent, The Turning Point...!, FADED HOPE AND SILVER LINING, Numerical Illusion, Food Epiphany and Eating Etiquette, Life is Series of Unpredicted Journeys, Moving to Square One.
 - "Life in Nanjing, China for a Month" was already in Travel. Now 30 Travel / 19 Others.
 - myworld commit 823a106, live bundle index-2UaDuN7F.js verified.
+
+## Card order/category tweak (Dec 22, 2026, ~10:34 PM PST)
+- "2015 - Conundrum of Nature" (June 5, 2016, Others) moved to the very end of latestStories — now last card in the Others column.
+- "US@May 2009 - Reminiscent of past" (September 6, 2009) moved Others → Travel, in date position. Now 31 Travel / 18 Others.
+- Commit c0e3518 to nepalboy/myworld.
