@@ -74,3 +74,13 @@
   - Under Shadow Of a Green Tree → /2007/06/under-shadow-of-green-tree.html
   - The End Begins → /2007/07/end-begins.html
 - Commit 971ede2 nepalboy/myworld, live bundle index-CetYqiT6.js verified.
+
+## All cards point to blogspot where match exists (Dec 22, 2026 ~10:55 PM PST)
+- Ravi approved pointing all cards to blogspot where a match exists. Checked all 57 cards against nepalilad.blogspot.com feed (44 posts).
+- Switched 31 cards from Travelnew to corresponding nepalilad.blogspot.com permalinks (each verified HTTP 200): Hiking Cowles Mountain in Dashain, Exploring South and North Fortuna, Torrey Pines, Shakira Shakes Snapdragon, Hiking Kilimanjaro, Hiking Mt. Whitney 2024, To Everest Base Camp and Back (blogspot title "Hiking to Everest Base Camp"), Trip to Catalina Island, Sky Diving in San Diego, Palomar Mountain, Petco COVID volunteering, Trip to Portland Oregon, Traveling in Himalayas, Hiking Anza-Borrego, 2015 - Conundrum of Nature, Road Trip Kansas City to San Diego, Lawrence in Nutshell, Reminiscent of Carbondale, Fall of 2012, The Change Summer of 2012, 2012 to 2069, 24*7*365 days, Fall in Carbondale, The Summer of 2011, After Six Months, The Wind Moves On, After 100 Days, After One Month, Transition I, TRANSITION, US@May 2009 - Reminiscent of past.
+- Kept on Travelnew (no blogspot match): Knott's Berry Farm with Ryan and Ella, Ed Sheeran Live at Petco Park, Trip to Aconcagua, Paragliding in Pokhara.
+- Miami cruise (Navigating Eastern Caribbean on Icon of the Seas): no blogspot match, kept existing myworld link.
+- Hot Springs Mountain and Black Mountain: Ravi corrected "No don't do for those two" — kept pointing to nepaliboy.com static pages (/hot-springs-mountain/, /black-mountain/), not blogspot.
+- 8 project cards in Others unchanged. China 11 already blogspot. Total blogspot card links now 42.
+- Note: Traversing With Time card still points to Travelnew homepage (https://nepalboy.github.io/Travelnew/#/), left unchanged per instruction.
+- Commit f4a98ea to nepalboy/myworld, live bundle index-B6szuMtK.js verified (md5 matches local build).
