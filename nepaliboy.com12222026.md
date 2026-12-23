@@ -39,3 +39,8 @@
 - The 8 project cards (Traversing With Time, MedicSec, Picture Speaks, San Diego Soccer, The Hope, My Muse Everest, I Love Immigration, Meet Me and Muse Everest at LinkedIn) were already in the Others column of Latest Stories (dated Dec 22, 2026) — verified, no duplicates added.
 - Deleted the Showcase of My Passions section from homepage (src/App.tsx), removed unused ProjectCard/projects imports. Homepage now hero → Latest Stories (31 Travel / 26 Others) → footer.
 - Commit 7708424 to nepalboy/myworld.
+
+## Lawrence-to-2015 cards moved to Travel (Dec 22, 2026, late evening)
+- Ravi: "all cards from Lawrence in nutshells to 2015 should goto travel".
+- Span contained: Lawrence in Nutshell (Jul 14, 2013, Others→Travel), Road Trip - Kansas City to San Diego (Mar 22, 2015, already Travel), 2015 - Conundrum of Nature (Others→Travel, repositioned by its Jun 5, 2016 date; this overrides its earlier bottom-of-Others placement per latest instruction).
+- Counts: 33 Travel / 24 Others.
