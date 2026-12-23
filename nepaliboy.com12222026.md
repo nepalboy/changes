@@ -17,3 +17,9 @@
 - "Showcase of My Passions" (projects cards) was rendering below all 49 story cards and effectively not visible; moved above Latest Stories, heading renamed from "My Collections" to "Showcase of My Passions", holiday colors applied.
 - Footer "Last updated" set to December 22, 2026.
 - Commits nepalboy/myworld: 2d28f08, 987972b, c281fa1. Live bundle index-DfLlySQD.js verified on nepaliboy.com.
+
+## China blogs moved to Travel (Dec 22, 2026, late evening)
+- Ravi: "Move all china blogs to the travel section."
+- Moved 10 cards from Others to Travel (2006-2007 Nanjing/China course era): The End Begins, Under Shadow Of a Green Tree, Civilization and Superiority, Placidly Quiescent, The Turning Point...!, FADED HOPE AND SILVER LINING, Numerical Illusion, Food Epiphany and Eating Etiquette, Life is Series of Unpredicted Journeys, Moving to Square One.
+- "Life in Nanjing, China for a Month" was already in Travel. Now 30 Travel / 19 Others.
+- myworld commit 823a106, live bundle index-2UaDuN7F.js verified.
