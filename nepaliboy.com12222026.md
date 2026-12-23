@@ -93,3 +93,8 @@
 - Removed "Traversing With Time" card from Others column (deleted from latestStories in src/data/projects.ts).
 - Counts: 46 Travel / 10 Others, 56 cards total.
 - Commit 219258d to nepalboy/myworld, live bundle index-hkCAygVp.js verified (md5 matches local build, title absent).
+
+## The Hope card to top of Others + Book badge (~11:10 PM PST)
+- Moved "The Hope" card to top of Others column (first in latestStories array).
+- Added optional `badge` field to Story; The Hope badge "📖 Book", rendered above title as blue pill (white text on #1d4ed8, Others blue theme).
+- URL/date/category unchanged. Build passed, commit df48678, live bundle index-pAtZDsqP.js md5-verified, badge present, Hope first among 10 Others.
