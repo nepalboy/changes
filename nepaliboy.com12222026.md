@@ -84,3 +84,7 @@
 - 8 project cards in Others unchanged. China 11 already blogspot. Total blogspot card links now 42.
 - Note: Traversing With Time card still points to Travelnew homepage (https://nepalboy.github.io/Travelnew/#/), left unchanged per instruction.
 - Commit f4a98ea to nepalboy/myworld, live bundle index-B6szuMtK.js verified (md5 matches local build).
+
+## Late evening — photo hosting for nepalilad posts (Dec 22, 2026)
+- Hosted 36 Miami/Eastern Caribbean cruise photos at public/images/miami-cruise-2026/ (commit 1361f6d) and 11 Knott's Berry Farm photos at public/images/knotts-2026/ (commit d7b7fa8) for upcoming nepalilad.blogspot.com posts; verified live 200 image/jpeg.
+- Hosted publish-ready blogspot draft bodies at public/blogspot-posts/ (blogspot-eastern-caribbean.html, blogspot-knotts-berry-farm.html, blogspot-aconcagua.html, commit 7117ec7) pending Blogger publishing.
