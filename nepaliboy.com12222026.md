@@ -59,3 +59,18 @@
 - Others cards: very light blue #eff6ff background, blue #2563eb border, navy #1e3a8a titles, #1d4ed8 dates/links.
 - Body text #1a1a1a on both tints for readability; page background neutral #f7f7f5; navbar/hero/footer deep green with gold accent, hero blends to blue.
 - Commit 5fa5233 to nepalboy/myworld.
+
+## China cards link to blogspot (Dec 22, 2026 ~10:52 PM PST)
+- All 11 China/Nanjing Travel cards now link to their corresponding nepalilad.blogspot.com posts (verified exact title match in Blogger feed, each URL HTTP 200), instead of Travelnew:
+  - Life in Nanjing, China for a Month → /2006/10/nanjing-in-nutshell.html
+  - Moving to Square One → /2006/11/moving-to-square-one.html
+  - Life is Series of Unpredicted Journeys → /2006/12/life-is-series-of-unpredicted-journey.html
+  - Food Epiphany and Eating Etiquette → /2006/12/food-epiphany-and-eating-etiquette.html
+  - Numerical Illusion → /2007/01/numerical-illusion.html
+  - FADED HOPE AND SILVER LINING → /2007/02/faded-hope-and-silver-lining.html
+  - The Turning Point...! → /2007/03/turning-point.html
+  - Placidly Quiescent → /2007/04/placidly-quiescent.html
+  - Civilization and Superiority → /2007/05/civilization-and-superiority.html
+  - Under Shadow Of a Green Tree → /2007/06/under-shadow-of-green-tree.html
+  - The End Begins → /2007/07/end-begins.html
+- Commit 971ede2 nepalboy/myworld, live bundle index-CetYqiT6.js verified.
