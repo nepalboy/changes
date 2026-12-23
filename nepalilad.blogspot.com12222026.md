@@ -84,3 +84,5 @@ Status: in progress. Result to be appended when verified live.
 ## Late evening — three posts prepared, not yet published (Dec 22, 2026)
 - Ravi asked to add to nepalilad: "Navigating Eastern Caribbean on Icon of the Seas" (Nov 20–29, 2026 cruise), "Knott's Berry Farm with Ryan and Ella" (Aug 22, 2026), "Trip to Aconcagua [22,841 ft]" (Dec 25, 2025–Jan 17, 2026). Verified none exist on blog yet (44-post feed).
 - Publish-ready HTML bodies prepared in ~/workspace/blogspot-posts/ and hosted at nepaliboy.com/blogspot-posts/. Publishing pending: no stored Blogger API credentials; needs Blogger web editor (browser) or Apps Script route. After publishing, point nepaliboy.com Miami/Knott's/Aconcagua cards to blogspot URLs.
+
+- Published 3 posts Dec 22, 2026: Navigating Eastern Caribbean on Icon of the Seas (dated Nov 2026), Knott's Berry Farm with Ryan and Ella (Aug 2026), Trip to Aconcagua [22,841 ft] (Jan 2026).

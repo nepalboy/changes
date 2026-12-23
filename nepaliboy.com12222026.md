@@ -98,3 +98,5 @@
 - Moved "The Hope" card to top of Others column (first in latestStories array).
 - Added optional `badge` field to Story; The Hope badge "📖 Book", rendered above title as blue pill (white text on #1d4ed8, Others blue theme).
 - URL/date/category unchanged. Build passed, commit df48678, live bundle index-pAtZDsqP.js md5-verified, badge present, Hope first among 10 Others.
+
+- Cards updated to new blogspot URLs: Navigating Eastern Caribbean → nepalilad.blogspot.com/2026/11/navigating-eastern-caribbean-on-icon-of.html; Knott's Berry Farm → /2026/08/knotts-berry-farm-with-ryan-and-ella.html; Trip to Aconcagua → /2026/01/trip-to-aconcagua-22841-ft.html. Commit e0431a2.
