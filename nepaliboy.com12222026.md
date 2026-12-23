@@ -8,3 +8,12 @@
 - Each Travelnew card links to https://nepalboy.github.io/Travelnew/#/post/<id> with the post's image (absolute URL) and a description from the post's first paragraphs. Existing richer descriptions kept for Cowles, Torrey Pines, Fortuna, Everest Base Camp.
 - Added `date` field to Story and display it on each card (src/App.tsx, .story-date in src/App.css).
 - Build passed (tsc + vite). Pushed nepalboy/myworld commit 9e69e67; GitHub Actions deploys.
+
+## Holiday colors + Travel/Others layout (Dec 22, 2026 evening)
+- Categorized 49 story cards: 20 Travel, 29 Others (category field in src/data/projects.ts), date-desc within each.
+- Layout: first three columns Travel cards, last (4th) column Others, with "🎄 Travel" / "✨ Others" headings; tablet 2+1, mobile single column Travel then Others.
+- Holiday colors page + cards: deep green #0b3d2e/#14532d, red #b91c1c, gold #d4af37/#fbbf24, cream #fdf6e3 background, cream cards with gold (travel) / red (others) borders.
+- Removed "My Collections" from top navigation menu (route/section code kept).
+- "Showcase of My Passions" (projects cards) was rendering below all 49 story cards and effectively not visible; moved above Latest Stories, heading renamed from "My Collections" to "Showcase of My Passions", holiday colors applied.
+- Footer "Last updated" set to December 22, 2026.
+- Commits nepalboy/myworld: 2d28f08, 987972b, c281fa1. Live bundle index-DfLlySQD.js verified on nepaliboy.com.
