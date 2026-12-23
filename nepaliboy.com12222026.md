@@ -52,3 +52,10 @@
 - Moved 13 cards from Others to Travel: Reminiscent of Carbondale 11/12 and Inspiring : Five L (Jan 6, 2013) and every card below it in Others — Fall of 2012:Reinventing Myself...., The Change.....Summer of 2012, 2012 to 2069 - The Game of Number, 24*7*365 days, Fall in Carbondale, The Summer of 2011, After Six Months...., The Wind Moves On.........., After 100 Days, After One Month, Transition I, TRANSITION (Nov 16, 2010).
 - Final counts: 46 Travel / 11 Others (8 project cards + Ed Sheeran, Shakira, Petco volunteering).
 - Commit c8b02c6 to nepalboy/myworld.
+
+## Two-theme colors: Travel green / Others blue (Dec 22, 2026, ~10:48 PM PST)
+- Replaced holiday red/gold card theme (Ravi: "doesn't look good") with Travel = green, Others = blue.
+- Travel cards: very light green #f0fdf4 background, green #15803d border, dark green #14532d titles, #166534 dates/links.
+- Others cards: very light blue #eff6ff background, blue #2563eb border, navy #1e3a8a titles, #1d4ed8 dates/links.
+- Body text #1a1a1a on both tints for readability; page background neutral #f7f7f5; navbar/hero/footer deep green with gold accent, hero blends to blue.
+- Commit 5fa5233 to nepalboy/myworld.
