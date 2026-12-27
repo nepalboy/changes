@@ -8,3 +8,9 @@
 - Footer "Last updated" set to December 26, 2026 (src/App.tsx).
 - Build passed locally (tsc + vite, bundle index-BB0yOHms.js). Pushed nepalboy/myworld commit 6cadff0 (28 files); GitHub Actions "Deploy to GitHub Pages" run 52027780901 completed success.
 - Verified live Dec 26, 2026 ~3:56 PM PST: https://www.nepaliboy.com/mount-woodson/ returns 200 and renders the full blog; cover/trailhead/sign images return 200 image/jpeg with correct bytes; summit video returns 200 video/mp4; homepage serves bundle index-BB0yOHms.js (matching local build) containing the Mount Woodson card linking to /mount-woodson/ and the December 26, 2026 footer.
+
+## Mount Woodson compass updated with mountain names + elevations (Dec 26, 2026, ~4:00 PM PST)
+- Ravi, after viewing the published blog: "Compass doesn't have mountain and elevation update it."
+- Summit compass rose on https://www.nepaliboy.com/mount-woodson/ rebuilt (larger 400×360 viewBox) so every peak is labeled on the compass itself with name, elevation, and bearing; the "Every peak, by bearing" list now also shows each elevation. Verified elevations: Mount Woodson (center) 2,896 ft; Palomar Mountain 6,142 ft · 15°; Hot Springs Mountain 6,533 ft · 47°; Volcan Mountain 5,353 ft · 61°; Cuyamaca Peak 6,512 ft · 102°; Iron Mountain 2,696 ft · 178°; Cowles Mountain 1,591 ft · 194°; Mount Soledad 823 ft · 233°; Black Mountain 1,552 ft · 261°; Lake Poway trailhead ~953 ft · 265° (list only).
+- Same compass update requested in the Muse space `mount-woodson-dec-26-2026-hike` via artifact.edit so both copies match.
+- Pushed nepalboy/myworld commit 7102f7e (public/mount-woodson/index.html). Verified live Dec 26, 2026: page returns 200 and contains all peak name + elevation labels on the compass and in the bearings list.
