@@ -8,3 +8,7 @@
 - Added SiteSearch component in the navbar (all pages): client-side search indexing projects + latestStories (title, description, tags, category, date), fuzzy/typo-tolerant, ranked top 8, popular-search chips (Everest, Kilimanjaro, Black Mountain, MedicSec, immigration, San Diego soccer), keyboard support (Esc/Enter/arrows).
 - Files: src/components/SiteSearch.tsx, src/components/SiteSearch.css, src/App.tsx, src/App.css.
 - No backend, API key, or cost. Build verified locally before deploy.
+
+## 101: How My Site Works article (Dec 31, 2026)
+- New technical article at /how-my-site-works-101/ with connection/model-query diagram: static stack, outbound-only VM, ephemeral ports, htons(443), SSH on 443 with ECDSA P-384 (Ed25519 deprecated per Dec 30 NSA/CISA/NIST), agent loop.
+- Card added at top of projects + latest stories (searchable via navbar search).
