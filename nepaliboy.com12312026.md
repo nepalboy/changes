@@ -18,3 +18,4 @@
 - Navbar search panel gains "🏔️ Ask AI about this" button: POST /ask returns AI answer (grounded in site content, cited) on top + ranked results below.
 - myworld commit 46501a5 (SiteSearch.tsx/css). Build verified, bundle contains endpoint.
 - UX fix same day: Ask Everest AI panel always visible on search focus with primer question chips (mountains climbed, MedicSec, The Hope book, San Diego soccer, immigration journey); clicking a primer asks immediately. Placeholder now "Ask or search: ...".
+- 101 article updated: new architecture diagram v3 (Cloudflare Worker site-agent, Gemini, both sites, ThinkPad agents) + section 7 explaining the live agent; og:image switched to diagram-v3.png.
