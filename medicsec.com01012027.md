@@ -1,0 +1,8 @@
+# medicsec.com — Jan 1, 2027
+
+- Published technical article "How I Designed My First Multi-Agent System" (byline Dec 31, 2026; listed 01 Jan 2027) at https://www.medicsec.com/#/articles/how-i-designed-my-first-multi-agent-system — Ravi approved publish Jan 1, 2027. Medicsec only; no nepaliboy.com card per Ravi.
+  - Opens with 2015 IBM Big Data Hub multiagent article hook + analysis paragraph; Ask Everest site-search agent focus (Cloudflare Worker + Gemini, grounded retrieval, index building, panel UX, failures); brief ThinkPad stock agents; agent security/RBAC section. API keys blacked out.
+  - Added to src/data/content.ts (featured, technical, tags), ArticleDetail.tsx body, homepage Latest Insights (technical badge).
+  - Static share page public/how-i-designed-my-first-multi-agent-system/ with new og image public/images/multi-agent-system-jan2027.png (1200x627).
+  - Commits: medicsec main af20277, gh-pages 4c5aec3; live bundle index-C8lclmbr.js verified matching local dist.
+  - Ask Everest index rebuilt: site-agent f42a488, index-medicsec.json 24 items including new article.
