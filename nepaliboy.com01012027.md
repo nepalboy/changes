@@ -42,3 +42,9 @@ Commit: 3c9815d (nepalboy/myworld). Footer updated to 2027 / January 1, 2027.
 - Weather now shows BOTH units for BOTH cities (e.g. "Rain 62°F / 16.8°C", "Clear 49°F / 9.5°C"): Open-Meteo fetched in Celsius, Fahrenheit computed client-side.
 - "From the Foothills of the Himalayas to the Coast of California" tagline (.hero-sub) reduced 1.15rem/1rem → clamp(0.85rem, 1.6vw, 0.95rem), mobile 0.8rem, same color.
 - Commit: 6d5b915 (nepalboy/myworld). Live bundle index-DFc7ezVr.js / index-CCmM0je0.css verified, including topbar padding/gap, hero-sub clamp, and °F/°C conversion in live assets.
+
+## Search hikes by difficulty — "medium" works (Ravi feedback 10:14 AM PT)
+- Ravi typed "medium" into Ask Everest and got no results: hike difficulty (Low/Medium/High badges added earlier today) was not in the search index.
+- SiteSearch now indexes hikeInfo (difficulty, expected time, parking, distance, elevation) as searchable tags; "medium", "medium hikes", "low", "high", "difficulty" return matching hikes, result meta shows difficulty, and "Medium hikes" added to popular searches.
+- Site-agent index builder parses hikeInfo into indexed tags/description; index.json rebuilt (60 items; 5 medium, 3 low, 5 high). Ask Everest endpoint verified: "medium hikes" returns Mount Woodson, Cowles, Fortuna, Palomar, Anza-Borrego with links.
+- Commits: 11440c0 (nepalboy/myworld, live bundle index-BVnFHfVE.js verified), 77e9bae (nepalboy/site-agent).
