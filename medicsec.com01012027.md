@@ -10,3 +10,7 @@
 - Ravi edits Jan 1, 2027 ~10:35 AM PT to multi-agent article: removed "I did not build it."; opening now "models and tooling to build it cheaply and easily didn't exist then. Now, after 11 years, the concept has become reality." Removed whole "The panel, and verifying like an engineer" section; removed "Design so the worst case is boring" line; rewrote "What I would do next": 2027 experimentation, maybe local agent on existing hardware, no new hardware purchase, Muse + Muse Charm enough to tame. Draft file updated same edits.
 - Article reading layout (all articles): 800px column, body 1.125rem/1.75 line-height (1.0625rem mobile), paragraph/heading spacing, clearer blockquote/code/table/link styles via .article-body in src/index.css.
 - Commits: medicsec main 8a1c382, gh-pages de22374; live bundle index-DO-0wZ6F.js / index-B3JFlfzP.css verified, removed text absent from live JS.
+
+## Precision line in multi-agent article (~10:42 AM PT)
+- Ravi approved adding honest precision sentence, talking about stock experiment in that line: Ask Everest is one agent serving two sites (one Worker, one model, two indexes/personas, deterministic retrieval scaffolding); multi-agent system is the stock experiment (Agent 1 fetches, Agent 2 predicts, orchestrator coordinates through files).
+- Added to "What I built: Ask Everest" section, live article + draft. Commits main 722c3e3, gh-pages 07006fe, live bundle index-DvI9zWsm.js verified containing sentence.
