@@ -17,3 +17,4 @@
 - New separate project nepalboy/site-agent: Cloudflare Worker (site-agent.ravi-dhungel.workers.dev) + Gemini gemini-3.5-flash-lite, GEMINI_API_KEY in Worker secrets, CORS locked to nepaliboy.com, index of 59 items from projects.ts rebuilt daily by GitHub Actions.
 - Navbar search panel gains "🏔️ Ask AI about this" button: POST /ask returns AI answer (grounded in site content, cited) on top + ranked results below.
 - myworld commit 46501a5 (SiteSearch.tsx/css). Build verified, bundle contains endpoint.
+- UX fix same day: Ask Everest AI panel always visible on search focus with primer question chips (mountains climbed, MedicSec, The Hope book, San Diego soccer, immigration journey); clicking a primer asks immediately. Placeholder now "Ask or search: ...".
