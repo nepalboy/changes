@@ -24,3 +24,8 @@ Every hike card now shows a corner badge — LOW (green #15803D), MEDIUM (amber 
 
 Parking fees are approximate as of Jan 2027 and can change; check before driving out.
 Commit: 3c9815d (nepalboy/myworld). Footer updated to 2027 / January 1, 2027.
+
+## Smaller welcome heading + live San Diego / Bhaktapur top bar
+- "Welcome to Nepaliboy.com" hero heading reduced from 2.8rem to clamp(1.4rem, 3vw, 1.65rem) and recolored to #FF8FA3, a bright tint of brand crimson #DC143C, for contrast on the slate-to-Himalayan-blue hero. Gradient text treatment removed.
+- New fixed top bar: top-left San Diego (America/Los_Angeles), top-right Bhaktapur (Asia/Kathmandu, UTC+5:45). Each shows city, live time ticking every second, date, and current weather. Weather from Open-Meteo free no-key API, refreshed every 15 minutes, graceful "—" fallback if fetch fails. San Diego in °F, Bhaktapur in °C. Mobile stacks each city compactly without overflow; Ask Everest badge/panel unaffected.
+- Commit: ed37b6f (nepalboy/myworld). Live bundle index-XgrYCaeV.js verified.
