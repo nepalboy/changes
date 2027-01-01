@@ -12,3 +12,8 @@
 ## 101: How My Site Works article (Dec 31, 2026)
 - New technical article at /how-my-site-works-101/ with connection/model-query diagram: static stack, outbound-only VM, ephemeral ports, htons(443), SSH on 443 with ECDSA P-384 (Ed25519 deprecated per Dec 30 NSA/CISA/NIST), agent loop.
 - Card added at top of projects + latest stories (searchable via navbar search).
+
+## Live AI search agent (Dec 31, 2026)
+- New separate project nepalboy/site-agent: Cloudflare Worker (site-agent.ravi-dhungel.workers.dev) + Gemini gemini-3.5-flash-lite, GEMINI_API_KEY in Worker secrets, CORS locked to nepaliboy.com, index of 59 items from projects.ts rebuilt daily by GitHub Actions.
+- Navbar search panel gains "🏔️ Ask AI about this" button: POST /ask returns AI answer (grounded in site content, cited) on top + ranked results below.
+- myworld commit 46501a5 (SiteSearch.tsx/css). Build verified, bundle contains endpoint.
