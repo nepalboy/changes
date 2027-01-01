@@ -14,3 +14,11 @@
 ## Precision line in multi-agent article (~10:42 AM PT)
 - Ravi approved adding honest precision sentence, talking about stock experiment in that line: Ask Everest is one agent serving two sites (one Worker, one model, two indexes/personas, deterministic retrieval scaffolding); multi-agent system is the stock experiment (Agent 1 fetches, Agent 2 predicts, orchestrator coordinates through files).
 - Added to "What I built: Ask Everest" section, live article + draft. Commits main 722c3e3, gh-pages 07006fe, live bundle index-DvI9zWsm.js verified containing sentence.
+
+## Multi-agent article edits (~11:08 AM PT, Ravi)
+- Linked every prose mention: nepaliboy.com -> https://www.nepaliboy.com/ and medicsec.com -> https://www.medicsec.com/ (3 links each: intro, Ask Everest visitor line, index section; code blocks unchanged).
+- Panel section "The panel, and verifying like an engineer" confirmed absent (removed 8a1c382; Ravi's 10:58-11:06 AM photos showed stale cached bundle — no service worker; GitHub Pages Cache-Control max-age=600 on index.html + already-open tab holding old JS in memory; live already served index-DvI9zWsm.js without it).
+- Security section replaced with teaser heading "Trust, safety and security: how I think about agents" — next article, coming soon. Entire "Agent RBAC is administered by the platform owner..." paragraph and remaining controls/lanes paragraphs deleted.
+- Marked "Score the stock predictions..." paragraph confirmed absent; What-next remains 2027 experimentation / maybe local agent / no new hardware / Muse + Muse Charm enough to tame.
+- Closing line added: "For now, look at the wind and rain from the window. Happy New Year 2027 — the agent year 😄😄" (disclaimer below kept).
+- Commits: medicsec main f94c6db, gh-pages 6f6d157; live bundle index-DDtXVtuf.js md5 matches local dist; live grep present teaser/closing/links, absent panel/RBAC/score paragraph.
