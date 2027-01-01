@@ -29,3 +29,9 @@ Commit: 3c9815d (nepalboy/myworld). Footer updated to 2027 / January 1, 2027.
 - "Welcome to Nepaliboy.com" hero heading reduced from 2.8rem to clamp(1.4rem, 3vw, 1.65rem) and recolored to #FF8FA3, a bright tint of brand crimson #DC143C, for contrast on the slate-to-Himalayan-blue hero. Gradient text treatment removed.
 - New fixed top bar: top-left San Diego (America/Los_Angeles), top-right Bhaktapur (Asia/Kathmandu, UTC+5:45). Each shows city, live time ticking every second, date, and current weather. Weather from Open-Meteo free no-key API, refreshed every 15 minutes, graceful "—" fallback if fetch fails. San Diego in °F, Bhaktapur in °C. Mobile stacks each city compactly without overflow; Ask Everest badge/panel unaffected.
 - Commit: ed37b6f (nepalboy/myworld). Live bundle index-XgrYCaeV.js verified.
+
+## Welcome heading much smaller + top bar in two lines (Ravi feedback 9:35 AM PT)
+- Ravi verified live and said the welcome heading was still big and to keep the weather/time info in two lines.
+- "Welcome to Nepaliboy.com" reduced again: clamp(1.4rem, 3vw, 1.65rem) → clamp(1rem, 2vw, 1.15rem), same #FF8FA3 brand crimson tint — a modest welcome line, not a hero headline (16px mobile, 18.4px desktop computed).
+- Top bar restructured to exactly two lines per city: Line 1 "City · time · date", Line 2 weather (temperature + condition). San Diego top-left, Bhaktapur top-right, nowrap + ellipsis so mobile never wraps to a third line; date shortened to weekday/month/day so it fits. Ask Everest untouched.
+- Commit: a5eec07 (nepalboy/myworld). Live bundle index-D5sYkUOn.js / index-BgP0bHN9.css verified, including hero clamp and .topbar-line rules in live CSS.
