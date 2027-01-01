@@ -12,3 +12,4 @@
 - Same as nepaliboy.com: navbar search bar replaced by Ask Everest avatar badge; panel with agent info, Ask Everest input, primer questions (eSTAR deliverables, SBOM, threat model, ISO 14971/AI safety, homomorphic encryption), AI answer + results.
 - Backend: nepalboy/site-agent Cloudflare Worker, site=medicsec, index-medicsec.json (23 items), medicsec persona, CORS medicsec.com.
 - medicsec main 3fd917a, gh-pages a849b90. Avatar public/everest-avatar.jpg.
+- Fixes: hash-route agent links (/#/articles/...), mobile panel pinned, blue underlined result links, panel closes on click. Verified live click-through.
