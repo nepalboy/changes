@@ -35,3 +35,10 @@ Commit: 3c9815d (nepalboy/myworld). Footer updated to 2027 / January 1, 2027.
 - "Welcome to Nepaliboy.com" reduced again: clamp(1.4rem, 3vw, 1.65rem) → clamp(1rem, 2vw, 1.15rem), same #FF8FA3 brand crimson tint — a modest welcome line, not a hero headline (16px mobile, 18.4px desktop computed).
 - Top bar restructured to exactly two lines per city: Line 1 "City · time · date", Line 2 weather (temperature + condition). San Diego top-left, Bhaktapur top-right, nowrap + ellipsis so mobile never wraps to a third line; date shortened to weekday/month/day so it fits. Ask Everest untouched.
 - Commit: a5eec07 (nepalboy/myworld). Live bundle index-D5sYkUOn.js / index-BgP0bHN9.css verified, including hero clamp and .topbar-line rules in live CSS.
+
+## Roomier weather bar, both °F/°C, smaller foothills tagline (Ravi feedback 9:48 AM PT)
+- Ravi said the weather looked very congested, asked to show both Fahrenheit and Centigrade, and to decrease the font of the foothills tagline. He approved processing/building/deploying the repository for these updates at 9:49 AM PT.
+- Top bar given breathing room: desktop padding 0.55rem 1.25rem, gap 2rem, line-height 1.45, city lines gap 0.15rem; mobile padding 0.45rem 0.7rem, gap 0.75rem, font 0.68rem. Navbar/hero offsets adjusted to match the taller bar (desktop navbar top 60px, hero margin-top 118px; mobile 51px / 192px). Still exactly two lines per city, nowrap/ellipsis, Ask Everest untouched.
+- Weather now shows BOTH units for BOTH cities (e.g. "Rain 62°F / 16.8°C", "Clear 49°F / 9.5°C"): Open-Meteo fetched in Celsius, Fahrenheit computed client-side.
+- "From the Foothills of the Himalayas to the Coast of California" tagline (.hero-sub) reduced 1.15rem/1rem → clamp(0.85rem, 1.6vw, 0.95rem), mobile 0.8rem, same color.
+- Commit: 6d5b915 (nepalboy/myworld). Live bundle index-DFc7ezVr.js / index-CCmM0je0.css verified, including topbar padding/gap, hero-sub clamp, and °F/°C conversion in live assets.
