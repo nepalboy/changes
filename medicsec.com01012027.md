@@ -6,3 +6,4 @@
   - Static share page public/how-i-designed-my-first-multi-agent-system/ with new og image public/images/multi-agent-system-jan2027.png (1200x627).
   - Commits: medicsec main af20277, gh-pages 4c5aec3; live bundle index-C8lclmbr.js verified matching local dist.
   - Ask Everest index rebuilt: site-agent f42a488, index-medicsec.json 24 items including new article.
+- Added Ravi's exact 2015 IBM closing paragraph as quoted block after IBM analysis paragraph in multi-agent article, attributed "Ravi Dhungel, IBM Big Data Hub, September 18, 2015" with archive link. Commits: medicsec main b2e6393, gh-pages fcce3cf; bundle index-BGImU0O8.js.
